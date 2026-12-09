@@ -1,4 +1,4 @@
-# Lab - <Title>
+# Lab - Docker Containerisation and Deployment
 
 <Brief description and overview>
 
